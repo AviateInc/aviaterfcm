@@ -1,6 +1,7 @@
 {
     "name": "aviate-rf",
     "version": "0.1.0",
+    "author": "Dayne Voller",
     "private": true,
     "scripts": {
         "dev": "next dev",
