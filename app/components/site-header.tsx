@@ -18,19 +18,23 @@ export default function SiteHeader() {
         if (!open) {
             return;
         }
+
         function handleOutside(event: PointerEvent) {
             if (event.target instanceof Node && !container.current?.contains(event.target)) {
                 setOpen(false);
             }
         }
+
         function handleEscape(event: globalThis.KeyboardEvent) {
             if (event.key === "Escape") {
                 setOpen(false);
                 trigger.current?.focus();
             }
         }
+
         document.addEventListener("pointerdown", handleOutside);
         document.addEventListener("keydown", handleEscape);
+        
         return () => {
             document.removeEventListener("pointerdown", handleOutside);
             document.removeEventListener("keydown", handleEscape);
@@ -45,7 +49,7 @@ export default function SiteHeader() {
                 aria-label="Aviate RFCM home"
             >
                 <Image
-                    src={aviateLogo}
+                    src={ aviateLogo }
                     alt=""
                     aria-hidden="true"
                     className="h-14 w-auto shrink-0 object-contain sm:h-10"
@@ -79,32 +83,33 @@ export default function SiteHeader() {
                 </div>
 
                 <div
-                    ref={container}
+                    ref={ container }
                     className="relative shrink-0"
-                    onBlur={(event) => {
+                    onBlur={ (event) => {
                         if (!event.currentTarget.contains(event.relatedTarget)) {
                             setOpen(false);
                         }
                     }}
                 >
                     <button
-                        ref={trigger}
+                        ref={ trigger }
                         type="button"
                         className="btn btn-ghost size-11 min-h-11 rounded-xl border border-white/15 bg-transparent p-0 text-[#d4af37] shadow-none hover:border-[#d4af37]/50 hover:bg-white/5 focus-visible:outline-[#d4af37]"
-                        aria-label={open ? "Close navigation" : "Open navigation"}
-                        aria-expanded={open}
-                        aria-controls={menuId}
-                        onClick={() => setOpen((value) => !value)}
+                        aria-label={ open ? "Close navigation" : "Open navigation" }
+                        aria-expanded={ open }
+                        aria-controls={ menuId }
+                        onClick={ () => setOpen((value) => !value) }
                     >
-                        {open ? (
+                        { open ? (
                             <X className="size-6" aria-hidden="true" />
                         ) : (
                             <Menu className="size-6" aria-hidden="true" />
-                        )}
+                        ) }
                     </button>
-                    {open && (
+                    
+                    { open && (
                         <nav
-                            id={menuId}
+                            id={ menuId }
                             aria-label="Main navigation"
                             className="absolute top-full right-0 z-50 mt-3 w-64 max-w-[calc(100vw-2rem)] rounded-2xl border border-white/15 bg-[#101c24] p-2 shadow-xl shadow-black/30"
                         >
@@ -118,7 +123,7 @@ export default function SiteHeader() {
                                                 : undefined
                                         }
                                         className="min-h-11 rounded-xl px-4 py-3 text-slate-200 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37] aria-[current=page]:bg-white/5 aria-[current=page]:text-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         Home
                                     </Link>
@@ -132,7 +137,7 @@ export default function SiteHeader() {
                                                 : undefined
                                         }
                                         className="min-h-11 rounded-xl px-4 py-3 text-slate-200 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37] aria-[current=page]:bg-white/5 aria-[current=page]:text-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         Suppliers
                                     </Link>
@@ -141,7 +146,7 @@ export default function SiteHeader() {
                                     <a
                                         href="tel:+19169934000"
                                         className="min-h-11 gap-3 rounded-xl px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         <Phone
                                             className="size-4 shrink-0 text-[#d4af37]"
@@ -154,7 +159,7 @@ export default function SiteHeader() {
                                     <a
                                         href="mailto:sales@aviaterfcm.com"
                                         className="min-h-11 gap-3 rounded-xl px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         <Mail
                                             className="size-4 shrink-0 text-[#d4af37]"
