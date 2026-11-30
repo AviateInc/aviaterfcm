@@ -3,10 +3,7 @@ import Expertise from "../../public/expertise.jpg";
 
 export default function ExpertiseComponent() {
     return (
-        <section
-            className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12"
-            aria-labelledby="shipping"
-        >
+        <section className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12" aria-labelledby="shipping">
             <div className="mx-auto w-[calc(100%-2rem)] max-w-[1600px]">
                 <div className="card rounded-2xl border border-white/10 bg-slate-800/40 p-6 sm:rounded-3xl sm:p-8 lg:p-10">
                     <div className="grid items-start gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_18rem]">
@@ -49,7 +46,7 @@ export default function ExpertiseComponent() {
                         <figure className="block w-full max-w-64 justify-self-end md:self-center xl:max-w-72">
                             <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
                                 <Image
-                                    src={Expertise}
+                                    src={ Expertise }
                                     alt="Roof tiles stacked on timber battens during roof installation"
                                     fill
                                     sizes="(min-width: 1280px) 288px, 256px"

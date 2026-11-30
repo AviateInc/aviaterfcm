@@ -8,10 +8,7 @@ const departments = [
 
 export default function ContactComponent() {
     return (
-        <section
-            className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12"
-            aria-labelledby="contact-heading"
-        >
+        <section className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12"  aria-labelledby="contact-heading">
             <div className="mx-auto w-[calc(100%-2rem)] max-w-[1600px]">
                 <div className="card rounded-2xl border border-white/10 bg-slate-800/40 p-6 sm:rounded-3xl sm:p-8 lg:p-10">
                     <div className="grid items-start gap-10 lg:grid-cols-2 xl:gap-16">
@@ -31,13 +28,13 @@ export default function ContactComponent() {
                             </h2>
 
                             <dl className="mt-6 divide-y divide-white/10 text-base leading-7 sm:mt-8">
-                                {departments.map(({ label, email }) => (
+                                { departments.map(({ label, email }) => (
                                     <div
-                                        key={email}
+                                        key={ email }
                                         className="grid gap-2 py-4 first:pt-0 last:pb-0 "
                                     >
                                         <dt className="min-w-0 font-semibold text-slate-100">
-                                            {label}
+                                            { label }
                                         </dt>
                                         <dd className="flex min-w-0 items-start gap-3 text-slate-300">
                                             <Mail
@@ -45,10 +42,10 @@ export default function ContactComponent() {
                                                 aria-hidden="true"
                                             />
                                             <a
-                                                href={`mailto:${email}`}
+                                                href={`mailto:${ email }`}
                                                 className="link link-hover min-w-0 rounded-sm break-all underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300"
                                             >
-                                                {email}
+                                                { email }
                                             </a>
                                         </dd>
                                     </div>

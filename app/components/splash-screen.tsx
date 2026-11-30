@@ -50,11 +50,11 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
     return (
         <>
             <div
-                ref={content}
+                ref={ content }
                 tabIndex={-1}
                 className="flex min-h-full flex-1 flex-col outline-none"
             >
-                {children}
+                { children }
             </div>
 
             {visible && (
@@ -68,7 +68,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                     initial={{ opacity: 1 }}
                     animate={{ opacity: [1, 1, 0] }}
                     transition={{ duration: 5, times: [0, 0.92, 1], ease: "easeInOut" }}
-                    onKeyDown={(event) => {
+                    onKeyDown={ (event) => {
                         if (event.key === "Escape") {
                             setVisible(false);
                         }
@@ -86,7 +86,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
 
                     <div className="relative z-10 flex flex-col items-center text-center">
                         <Image
-                            src={aviateLogo}
+                            src={ aviateLogo }
                             alt=""
                             aria-hidden="true"
                             className="mb-5 h-14 w-auto object-contain sm:h-16"
@@ -126,7 +126,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                         <div className="absolute right-0 bottom-2 left-0 flex justify-around px-4">
                             {Array.from({ length: 12 }, (_, index) => (
                                 <span
-                                    key={index}
+                                    key={ index }
                                     className="h-0.5 w-4 rounded-full bg-blue-300/50 sm:w-7"
                                 />
                             ))}
@@ -197,9 +197,9 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                         <div className="mt-4 flex items-center justify-between gap-4 text-sm text-slate-400">
                             <span>Welcome aboard</span>
                             <button
-                                ref={skipButton}
+                                ref={ skipButton }
                                 type="button"
-                                onClick={() => setVisible(false)}
+                                onClick={ () => setVisible(false) }
                                 className="btn btn-ghost btn-sm min-h-10 rounded-full px-4 font-normal text-slate-200 hover:bg-white/10 focus-visible:outline-blue-300"
                             >
                                 Skip intro

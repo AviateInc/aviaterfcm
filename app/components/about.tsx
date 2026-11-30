@@ -12,7 +12,7 @@ export default function AboutComponent() {
                         <figure className="mx-auto block w-full max-w-64 md:mx-0 xl:max-w-72">
                             <div className="relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
                                 <Image
-                                    src={Office}
+                                    src={ Office }
                                     alt="Timothy P. Devine outside Aviate Enterprises"
                                     fill
                                     sizes="(min-width: 1280px) 288px, 256px"

@@ -13,7 +13,7 @@ export default function ShippingComponent() {
                         <figure className="mx-auto block w-full max-w-64 md:mx-0 md:self-center xl:max-w-72">
                             <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
                                 <Image
-                                    src={Shipping}
+                                    src={ Shipping }
                                     alt="Cardboard boxes packed and stacked for shipping"
                                     fill
                                     sizes="(min-width: 1280px) 288px, 256px"
@@ -48,7 +48,7 @@ export default function ShippingComponent() {
                                 </p>
 
                                 <p className="font-medium text-slate-100">
-                                    When you place an order, we’ll estimate shipping and delivery
+                                    When you place an order, we{"’"}ll estimate shipping and delivery
                                     dates for you based on the availability of your items and the
                                     shipping options you choose. Depending on the shipping provider
                                     you request, the shipping date will appear on the shipping

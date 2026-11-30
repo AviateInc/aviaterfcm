@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import aviateLogo from "../../public/Aviate_rfcm_gold.png";
+import SiteHeader from "./site-header";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import concrete from "../../public/concrete-floors.jpg";
 import construction from "../../public/construction-site.jpg";
@@ -110,61 +110,36 @@ export default function HomeCarousel() {
             aria-label="Roofing, flooring and construction materials"
             aria-roledescription="carousel"
 
-            onPointerEnter={(event) => {
+            onPointerEnter={ (event) => {
                 if (event.pointerType === "mouse") {
                     setHovered(true);
                 }
             }}
 
-            onPointerLeave={() => setHovered(false)}
-            onPointerDownCapture={() => setKeyboardFocus(false)}
+            onPointerLeave={ () => setHovered(false) }
+            onPointerDownCapture={() => setKeyboardFocus(false) }
 
-            onFocusCapture={(event) => {
+            onFocusCapture={ (event) => {
                 if (event.target.matches(":focus-visible")) {
                     setKeyboardFocus(true);
                 }
             }}
 
-            onBlurCapture={(event) => {
+            onBlurCapture={ (event) => {
                 if (!event.currentTarget.contains(event.relatedTarget)) {
                     setKeyboardFocus(false);
                 }
             }}
         >
-            <div className="flex items-center justify-between gap-3 px-1 pb-4 sm:gap-6 sm:pb-6">
-                <div
-                    className="flex items-center gap-2 text-base font-bold tracking-widest sm:gap-3 sm:text-xl"
-                    aria-label="Aviate RFCM"
-                >
-                    <Image
-                        src={aviateLogo}
-                        alt=""
-                        aria-hidden="true"
-                        className="h-14 w-auto shrink-0 object-contain sm:h-10"
-                        sizes="(min-width: 640px) 60px, 48px"
-                    />
-                    <span>
-                        AVIATE{" "}
-                        <span className="block text-xs font-normal tracking-widest text-slate-400 sm:ml-1 sm:inline sm:text-sm">
-                            RFCM
-                        </span>
-                    </span>
-                </div>
-                {/* <p className="max-w-40 text-right text-xs leading-relaxed text-slate-300 sm:max-w-80 sm:text-sm">
-                    Roofing. Flooring. Construction materials.
-                </p> */}
-                <span className="text-right text-xs leading-relaxed text-slate-300 sm:max-w-80 sm:text-sm">
-                    <strong>(916) 993-4000</strong> <span className="text-[#d4af37]"><strong>|</strong></span> <strong>sales@aviaterfcm.com</strong>
-                </span>
-            </div>
+            <SiteHeader />
 
             <div
                 id="home-carousel-gallery"
                 className="card relative isolate h-[clamp(14rem,22vw,20rem)] touch-pan-y overflow-hidden rounded-2xl bg-slate-800 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-blue-300 max-sm:h-[clamp(13.5rem,32.5svh,17.5rem)] sm:rounded-3xl"
-                tabIndex={0}
+                tabIndex={ 0 }
                 aria-label="Image gallery. Use the left and right arrow keys to browse."
-                onKeyDown={handleKeys}
-                onPointerDown={(event) => {
+                onKeyDown={ handleKeys }
+                onPointerDown={ (event) => {
                     if (event.pointerType !== "mouse" && event.isPrimary) {
                         swipeStart.current = { x: event.clientX, y: event.clientY };
                         setTouching(true);
@@ -193,20 +168,20 @@ export default function HomeCarousel() {
             >
                 {slides.map((slide, index) => (
                     <div
-                        key={index}
-                        className={`absolute inset-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${index === active ? "z-10 opacity-100" : "pointer-events-none opacity-0"}`}
+                        key={ index }
+                        className={ `absolute inset-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${ index === active ? "z-10 opacity-100" : "pointer-events-none opacity-0" }` }
                         role="group"
                         aria-roledescription="slide"
-                        aria-label={`${index + 1} of ${slides.length}: ${slide.category}`}
-                        aria-hidden={index !== active}
+                        aria-label={ `${ index + 1 } of ${ slides.length }: ${ slide.category }` }
+                        aria-hidden={ index !== active }
                     >
                         <Image
-                            src={slide.image}
-                            alt={slide.alt}
+                            src={ slide.image }
+                            alt={ slide.alt }
                             fill
                             sizes="(max-width: 1432px) calc(100vw - 32px), 1400px"
-                            preload={index === 0}
-                            loading={index === 0 ? undefined : "eager"}
+                            preload={ index === 0 }
+                            loading={ index === 0 ? undefined : "eager" }
                             placeholder="blur"
                             className="object-cover"
                             style={{ objectPosition: slide.position }}
@@ -216,16 +191,16 @@ export default function HomeCarousel() {
                         <div className="absolute right-6 bottom-[clamp(1.25rem,2.5vw,2.25rem)] left-[clamp(1.5rem,5vw,4.5rem)] max-w-3xl">
                             <p className="mb-2 flex items-center gap-2.5 text-sm font-semibold tracking-[0.17em] text-blue-400 uppercase">
                                 <span className="h-0.5 w-7 bg-current" aria-hidden="true" />
-                                {slide.category}
+                                { slide.category }
                             </p>
 
                             {index === 0 ? (
                                 <h1 className="max-w-[24ch] text-[clamp(1.75rem,3vw,3rem)] leading-[1.05] font-medium tracking-[-0.055em] text-balance max-sm:text-[clamp(1.5rem,6vw,2rem)]">
-                                    {slide.title}
+                                    { slide.title }
                                 </h1>
                             ) : (
                                 <h2 className="max-w-[24ch] text-[clamp(1.75rem,3vw,3rem)] leading-[1.05] font-medium tracking-[-0.055em] text-balance max-sm:text-[clamp(1.5rem,6vw,2rem)]">
-                                    {slide.title}
+                                    { slide.title }
                                 </h2>
                             )}
 
@@ -247,15 +222,15 @@ export default function HomeCarousel() {
             <div className="grid min-h-20 grid-cols-[1fr_auto] items-center gap-1 px-1 pt-3 sm:flex sm:justify-between sm:gap-4 sm:py-2">
                 <p
                     className="flex items-center gap-2.5 text-sm text-slate-400 tabular-nums sm:min-w-48"
-                    aria-live={autoplayPaused ? "polite" : "off"}
+                    aria-live={ autoplayPaused ? "polite" : "off" }
                     aria-atomic="true"
                 >
-                    <span className="text-white">{String(active + 1).padStart(2, "0")}</span>
+                    <span className="text-white">{ String(active + 1).padStart(2, "0") }</span>
                     <span className="text-slate-600">/</span>
-                    {String(slides.length).padStart(2, "0")}
+                    { String(slides.length).padStart(2, "0") }
 
                     <span className="ml-2 hidden border-l border-white/20 pl-4 sm:inline">
-                        {slides[active].category}
+                        { slides[active].category }
                     </span>
                 </p>
 
@@ -263,18 +238,18 @@ export default function HomeCarousel() {
                     className="col-span-2 row-start-2 flex items-center justify-center sm:order-0"
                     aria-label="Choose a slide"
                 >
-                    {slides.map((slide, index) => (
+                    { slides.map((slide, index) => (
                         <button
-                            key={index}
+                            key={ index }
                             type="button"
                             className="btn btn-ghost size-11 min-h-11 border-0 p-0 shadow-none hover:bg-white/10 focus-visible:outline-blue-300"
-                            aria-label={`Go to slide ${index + 1}: ${slide.category}`}
-                            aria-current={active === index ? "true" : undefined}
+                            aria-label={ `Go to slide ${ index + 1 }: ${ slide.category }` }
+                            aria-current={ active === index ? "true" : undefined }
                             aria-controls="home-carousel-gallery"
-                            onClick={() => setActive(index)}
+                            onClick={ () => setActive(index) }
                         >
                             <span
-                                className={`h-1.5 rounded-full transition-all duration-300 motion-reduce:transition-none ${active === index ? "w-7 bg-blue-300" : "w-1.5 bg-slate-500"}`}
+                                className={ `h-1.5 rounded-full transition-all duration-300 motion-reduce:transition-none ${ active === index ? "w-7 bg-blue-300" : "w-1.5 bg-slate-500" }` }
                             />
                         </button>
                     ))}
@@ -283,12 +258,12 @@ export default function HomeCarousel() {
                 <div className="flex justify-end gap-2 sm:min-w-48">
                     <button
                         type="button"
-                        className={controlClass}
+                        className={ controlClass }
                         aria-label={
                             paused ? "Start automatic slideshow" : "Pause automatic slideshow"
                         }
                         aria-controls="home-carousel-gallery"
-                        onClick={() => setPaused((value) => !value)}
+                        onClick={ () => setPaused((value) => !value) }
                     >
                         <svg
                             className="size-5"
@@ -298,16 +273,16 @@ export default function HomeCarousel() {
                             strokeWidth="1.5"
                             aria-hidden="true"
                         >
-                            {paused ? <path d="m9 5 10 7-10 7Z" /> : <path d="M9 5v14M15 5v14" />}
+                            { paused ? <path d="m9 5 10 7-10 7Z" /> : <path d="M9 5v14M15 5v14" /> }
                         </svg>
                     </button>
 
                     <button
                         type="button"
-                        className={controlClass}
+                        className={ controlClass }
                         aria-label="Previous slide"
                         aria-controls="home-carousel-gallery"
-                        onClick={() => advance(-1)}
+                        onClick={ () => advance(-1) }
                     >
                         <svg
                             className="size-5"
@@ -323,10 +298,10 @@ export default function HomeCarousel() {
                     
                     <button
                         type="button"
-                        className={controlClass}
+                        className={ controlClass }
                         aria-label="Next slide"
                         aria-controls="home-carousel-gallery"
-                        onClick={() => advance(1)}
+                        onClick={ () => advance(1) }
                     >
                         <svg
                             className="size-5"

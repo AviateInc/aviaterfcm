@@ -41,7 +41,7 @@ export default function AboutContinuedComponent() {
                         <figure className="block w-full max-w-64 justify-self-end xl:max-w-72">
                             <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-white/10 bg-slate-800">
                                 <Image
-                                    src={AboutContinued}
+                                    src={ AboutContinued }
                                     alt="Roof tiles stacked on timber battens during roof installation"
                                     fill
                                     sizes="(min-width: 1280px) 288px, 256px"

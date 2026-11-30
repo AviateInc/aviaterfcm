@@ -101,10 +101,10 @@ export default function ContactEmailForm() {
             <form
                 className="mt-6"
                 aria-labelledby="contact-form-heading"
-                aria-busy={status === "sending"}
-                onSubmit={handleSubmit}
+                aria-busy={ status === "sending" }
+                onSubmit={ handleSubmit }
             >
-                <fieldset disabled={status === "sending"} className="space-y-5 disabled:opacity-70">
+                <fieldset disabled={ status === "sending" } className="space-y-5 disabled:opacity-70">
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                         <div className="min-w-0">
                             <label
@@ -118,11 +118,11 @@ export default function ContactEmailForm() {
                             </label>
 
                             <input
-                                className={fieldClass}
+                                className={ fieldClass }
                                 id="contact-name"
                                 name="name"
                                 autoComplete="name"
-                                maxLength={100}
+                                maxLength={ 100 }
                                 required
                             />
                         </div>
@@ -139,12 +139,12 @@ export default function ContactEmailForm() {
                             </label>
 
                             <input
-                                className={fieldClass}
+                                className={ fieldClass }
                                 id="contact-email"
                                 name="email"
                                 type="email"
                                 autoComplete="email"
-                                maxLength={254}
+                                maxLength={ 254 }
                                 required
                             />
                         </div>
@@ -160,11 +160,11 @@ export default function ContactEmailForm() {
                         </label>
 
                         <input
-                            className={fieldClass}
+                            className={ fieldClass }
                             id="contact-company"
                             name="company"
                             autoComplete="organization"
-                            maxLength={150}
+                            maxLength={ 150 }
                         />
                     </div>
 
@@ -180,10 +180,10 @@ export default function ContactEmailForm() {
                         </label>
 
                         <input
-                            className={fieldClass}
+                            className={ fieldClass }
                             id="contact-subject"
                             name="subject"
-                            maxLength={150}
+                            maxLength={ 150 }
                             required
                         />
                     </div>
@@ -203,8 +203,8 @@ export default function ContactEmailForm() {
                             className="textarea min-h-36 w-full resize-y border-white/20 bg-slate-950/40 text-base text-slate-50 focus:border-blue-300 focus:outline-blue-300"
                             id="contact-message"
                             name="message"
-                            rows={5}
-                            maxLength={4000}
+                            rows={ 5 }
+                            maxLength={ 4000 }
                             required
                         />
                     </div>
@@ -216,20 +216,20 @@ export default function ContactEmailForm() {
                             id="contact-website"
                             name="website"
                             autoComplete="off"
-                            tabIndex={-1}
+                            tabIndex={ -1 }
                         />
                     </div>
 
                     <button
                         className="btn w-full border-blue-300 bg-blue-300 text-slate-950 shadow-none hover:border-blue-200 hover:bg-blue-200 focus-visible:outline-blue-300 sm:w-auto"
                         type="submit"
-                        disabled={!endpoint}
+                        disabled={ !endpoint }
                     >
-                        {status === "sending" ? "Sending�" : "Send message"}
+                        { status === "sending" ? "Sending�" : "Send message" }
                     </button>
                 </fieldset>
 
-                {!endpoint && (
+                { !endpoint && (
                     <p className="mt-4 text-sm leading-6 text-slate-400">
                         Online messaging is not available yet. Please email{" "}
                         <a
@@ -248,16 +248,16 @@ export default function ContactEmailForm() {
                     aria-live="polite"
                     aria-atomic="true"
                 >
-                    {feedback && (
-                        <p className={status === "error" ? "text-red-300" : "text-blue-200"}>
-                            {feedback}
+                    { feedback && (
+                        <p className={ status === "error" ? "text-red-300" : "text-blue-200" }>
+                            { feedback }
                         </p>
                     )}
 
-                    {previewUrl && (
+                    { previewUrl && (
                         <a
                             className="link mt-2 inline-block text-blue-300"
-                            href={previewUrl}
+                            href={ previewUrl }
                             target="_blank"
                             rel="noopener noreferrer"
                         >
