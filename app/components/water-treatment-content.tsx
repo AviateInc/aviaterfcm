@@ -18,16 +18,21 @@ function renderNode(node: WaterTreatmentContentNode, key: string): ReactNode {
     if (node.tag === "text") {
         return node.text;
     }
+
     if (node.tag === "br") {
         return <br key={key} />;
     }
+
     if (node.tag === "wbr") {
         return <wbr key={key} />;
     }
-    const children = node.children?.map((child, index) => renderNode(child, `${key}-${index}`));
+
+    const children = node.children?.map((child, index) => renderNode(child, `${ key }-${ index }`));
+
     if (!Object.hasOwn(contentStyles, node.tag)) {
-        return <Fragment key={key}>{children}</Fragment>;
+        return <Fragment key={ key }>{ children }</Fragment>;
     }
+
     return createElement(
         node.tag === "h3" ? "h2" : node.tag,
         { key, className: contentStyles[node.tag] },
@@ -38,7 +43,7 @@ function renderNode(node: WaterTreatmentContentNode, key: string): ReactNode {
 export default function WaterTreatmentContent({ nodes }: { nodes: WaterTreatmentContentNode[] }) {
     return (
         <div className="space-y-5">
-            {nodes.map((node, index) => renderNode(node, String(index)))}
+            { nodes.map((node, index) => renderNode(node, String(index))) }
         </div>
     );
 }

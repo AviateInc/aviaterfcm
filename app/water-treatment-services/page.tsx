@@ -111,41 +111,45 @@ export default function WaterTreatmentServicesPage() {
         <ServiceDetail
             title="Water Treatment Products & Services"
             description="With over 113 years of practical experience, customer service, and industry knowledge, Garratt-Callahan clients trust our water treatment expertise. Our products and services are designed to keep your water treatment program up-to-date and continually effective. We serve all types of industries, helping clients manage their water systems."
-            logo={garrattCallahanLogo}
+            logo={ garrattCallahanLogo }
             logoAlt="Garratt-Callahan logo"
         >
             <div className="mt-8 grid gap-6 xl:grid-cols-2 lg:gap-8">
-                {sections.map((section) => (
+                { sections.map((section) => (
                     <section
-                        key={section.id}
-                        aria-labelledby={section.id}
+                        key={ section.id }
+                        aria-labelledby={ section.id }
                         className="min-w-0 rounded-2xl border border-white/10 bg-slate-950/20 p-5 sm:p-6"
-                    >
+                    > 
+
                         <h2
-                            id={section.id}
+                            id={ section.id }
                             className="text-2xl leading-tight font-medium tracking-tight text-slate-50"
                         >
-                            {section.title}
+                            { section.title }
                         </h2>
+
                         <p className="mt-4 text-base leading-7 text-slate-300">
-                            {section.introduction}
+                            { section.introduction }
                         </p>
+
                         <ul className="mt-6 list-disc space-y-5 pl-5 text-base leading-7 text-slate-300 marker:text-[#d4af37]">
-                            {section.items.map((item) => (
-                                <li key={item.href} className="pl-1">
+                            { section.items.map((item) => (
+                                <li key={ item.href } className="pl-1">
                                     <Link
-                                        href={item.href}
+                                        href={ item.href }
                                         className="link link-hover rounded-sm font-semibold text-blue-300 underline-offset-4 hover:text-[#d4af37] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d4af37]"
                                     >
-                                        {item.title}
+                                        { item.title }
                                     </Link>{" "}
-                                    &ndash; {item.description}
+                                    &ndash; { item.description }
                                 </li>
                             ))}
                         </ul>
                     </section>
                 ))}
             </div>
+            
             <p className="mt-8 max-w-4xl rounded-r-xl border-l-2 border-[#d4af37] bg-slate-950/20 p-5 text-base leading-7 text-slate-300 sm:p-6">
                 As an Aviate RFCM and Garratt-Callahan client, you receive advice on system and
                 equipment operation from experts. From G-C&rsquo;s certified laboratory that follows
