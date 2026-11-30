@@ -82,15 +82,10 @@ export default function ContactEmailForm() {
                         maxWidth: "min(420px, calc(100vw - 32px))",
                         boxShadow: "0 16px 40px rgba(0, 0, 0, 0.3)",
                     },
-                    success: {
-                        iconTheme: { primary: "#93c5fd", secondary: "#101c24" },
-                    },
+                    success: { iconTheme: { primary: "#93c5fd", secondary: "#101c24" }},
                 }}
             />
-            <h3
-                id="contact-form-heading"
-                className="text-2xl font-medium tracking-tight text-slate-50"
-            >
+            <h3 id="contact-form-heading" className="text-2xl font-medium tracking-tight text-slate-50">
                 Send us a message
             </h3>
 
@@ -98,23 +93,15 @@ export default function ContactEmailForm() {
                 Tell us about your project or ask our team a question.
             </p>
 
-            <form
-                className="mt-6"
-                aria-labelledby="contact-form-heading"
-                aria-busy={ status === "sending" }
-                onSubmit={ handleSubmit }
-            >
+            <form className="mt-6" aria-labelledby="contact-form-heading" aria-busy={ status === "sending" } onSubmit={ handleSubmit }>
                 <fieldset disabled={ status === "sending" } className="space-y-5 disabled:opacity-70">
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+                        
                         <div className="min-w-0">
-                            <label
-                                className="mb-2 block text-sm font-medium text-slate-200"
-                                htmlFor="contact-name"
-                            >
+                            <label className="mb-2 block text-sm font-medium text-slate-200" htmlFor="contact-name">
                                 Name{" "}
-                                <span className="text-blue-300" aria-hidden="true">
-                                    *
-                                </span>
+                                
+                                <span className="text-blue-300" aria-hidden="true">*</span>
                             </label>
 
                             <input
@@ -128,14 +115,9 @@ export default function ContactEmailForm() {
                         </div>
 
                         <div className="min-w-0">
-                            <label
-                                className="mb-2 block text-sm font-medium text-slate-200"
-                                htmlFor="contact-email"
-                            >
+                            <label className="mb-2 block text-sm font-medium text-slate-200" htmlFor="contact-email">
                                 Email{" "}
-                                <span className="text-blue-300" aria-hidden="true">
-                                    *
-                                </span>
+                                <span className="text-blue-300" aria-hidden="true">*</span>
                             </label>
 
                             <input
@@ -151,10 +133,7 @@ export default function ContactEmailForm() {
                     </div>
 
                     <div>
-                        <label
-                            className="mb-2 block text-sm font-medium text-slate-200"
-                            htmlFor="contact-company"
-                        >
+                        <label className="mb-2 block text-sm font-medium text-slate-200" htmlFor="contact-company">
                             Company or organization{" "}
                             <span className="font-normal text-slate-400">(optional)</span>
                         </label>
@@ -169,14 +148,9 @@ export default function ContactEmailForm() {
                     </div>
 
                     <div>
-                        <label
-                            className="mb-2 block text-sm font-medium text-slate-200"
-                            htmlFor="contact-subject"
-                        >
+                        <label className="mb-2 block text-sm font-medium text-slate-200" htmlFor="contact-subject">
                             Subject{" "}
-                            <span className="text-blue-300" aria-hidden="true">
-                                *
-                            </span>
+                            <span className="text-blue-300" aria-hidden="true">*</span>
                         </label>
 
                         <input
@@ -189,14 +163,9 @@ export default function ContactEmailForm() {
                     </div>
 
                     <div>
-                        <label
-                            className="mb-2 block text-sm font-medium text-slate-200"
-                            htmlFor="contact-message"
-                        >
+                        <label className="mb-2 block text-sm font-medium text-slate-200" htmlFor="contact-message">
                             Message{" "}
-                            <span className="text-blue-300" aria-hidden="true">
-                                *
-                            </span>
+                            <span className="text-blue-300" aria-hidden="true">*</span>
                         </label>
 
                         <textarea
@@ -232,10 +201,7 @@ export default function ContactEmailForm() {
                 { !endpoint && (
                     <p className="mt-4 text-sm leading-6 text-slate-400">
                         Online messaging is not available yet. Please email{" "}
-                        <a
-                            className="link link-hover text-blue-300"
-                            href="mailto:sales@aviaterfcm.com"
-                        >
+                        <a className="link link-hover text-blue-300" href="mailto:sales@aviaterfcm.com">
                             sales@aviaterfcm.com
                         </a>
                         .
@@ -249,9 +215,7 @@ export default function ContactEmailForm() {
                     aria-atomic="true"
                 >
                     { feedback && (
-                        <p className={ status === "error" ? "text-red-300" : "text-blue-200" }>
-                            { feedback }
-                        </p>
+                        <p className={ status === "error" ? "text-red-300" : "text-blue-200" }>{ feedback }</p>
                     )}
 
                     { previewUrl && (

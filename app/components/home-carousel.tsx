@@ -8,43 +8,37 @@ import construction from "../../public/construction-site.jpg";
 import roofingWork from "../../public/roofing-work.jpg";
 import roofing from "../../public/roofing.jpg";
 
-const slides = [
-    {
+const slides = [{
         image: concrete,
         alt: "Concrete flooring",
         category: "Flooring",
         title: "A solid foundation.",
         position: "center",
-    },
-    {
+    }, {
         image: construction,
         alt: "Construction site, left-hand view",
         category: "Construction",
         title: "Where plans take shape.",
         position: "25% center",
-    },
-    {
+    }, {
         image: construction,
         alt: "Construction site, central view",
         category: "Construction",
         title: "See the bigger picture.",
         position: "center",
-    },
-    {
+    }, {
         image: construction,
         alt: "Construction site, right-hand view",
         category: "Materials",
         title: "The details make the difference.",
         position: "75% center",
-    },
-    {
+    }, {
         image: roofingWork,
         alt: "Roofing work in progress",
         category: "Roofing",
         title: "From the ground to the roof.",
         position: "center",
-    },
-    {
+    }, {
         image: roofing,
         alt: "Roofing materials and roof surface",
         category: "Roofing",
@@ -59,6 +53,7 @@ export default function HomeCarousel() {
     const [keyboardFocus, setKeyboardFocus] = useState(false);
     const [paused, setPaused] = useState(false);
     const [touching, setTouching] = useState(false);
+
     const swipeStart = useRef<{ x: number; y: number } | null>(null);
     const autoplayPaused = hovered || keyboardFocus || paused || touching;
 
@@ -101,8 +96,7 @@ export default function HomeCarousel() {
         }
     }
 
-    const controlClass =
-        "btn btn-circle btn-outline size-11 min-h-11 border-white/25 bg-transparent text-white shadow-none hover:border-blue-300 hover:bg-blue-300 hover:text-slate-950 focus-visible:outline-blue-300";
+    const controlClass = "btn btn-circle btn-outline size-11 min-h-11 border-white/25 bg-transparent text-white shadow-none hover:border-blue-300 hover:bg-blue-300 hover:text-slate-950 focus-visible:outline-blue-300";
 
     return (
         <section
@@ -147,10 +141,12 @@ export default function HomeCarousel() {
                     }
                 }}
 
-                onPointerUp={(event) => {
+                onPointerUp={ (event) => {
                     const start = swipeStart.current;
+                    
                     swipeStart.current = null;
                     setTouching(false);
+                    
                     if (start) {
                         const dx = event.clientX - start.x;
                         const dy = event.clientY - start.y;
@@ -161,12 +157,12 @@ export default function HomeCarousel() {
                     }
                 }}
 
-                onPointerCancel={() => {
+                onPointerCancel={ () => {
                     swipeStart.current = null;
                     setTouching(false);
                 }}
             >
-                {slides.map((slide, index) => (
+                { slides.map((slide, index) => (
                     <div
                         key={ index }
                         className={ `absolute inset-0 transition-opacity duration-700 ease-in-out motion-reduce:transition-none ${ index === active ? "z-10 opacity-100" : "pointer-events-none opacity-0" }` }
@@ -234,10 +230,7 @@ export default function HomeCarousel() {
                     </span>
                 </p>
 
-                <div
-                    className="col-span-2 row-start-2 flex items-center justify-center sm:order-0"
-                    aria-label="Choose a slide"
-                >
+                <div className="col-span-2 row-start-2 flex items-center justify-center sm:order-0" aria-label="Choose a slide">
                     { slides.map((slide, index) => (
                         <button
                             key={ index }
@@ -259,9 +252,7 @@ export default function HomeCarousel() {
                     <button
                         type="button"
                         className={ controlClass }
-                        aria-label={
-                            paused ? "Start automatic slideshow" : "Pause automatic slideshow"
-                        }
+                        aria-label={ paused ? "Start automatic slideshow" : "Pause automatic slideshow" }
                         aria-controls="home-carousel-gallery"
                         onClick={ () => setPaused((value) => !value) }
                     >

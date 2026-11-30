@@ -49,14 +49,16 @@ export default function SiteHeader() {
                 aria-label="Aviate RFCM home"
             >
                 <Image
-                    src={aviateLogo}
+                    src={ aviateLogo }
                     alt=""
                     aria-hidden="true"
                     className="h-14 w-auto shrink-0 object-contain sm:h-10"
                     sizes="(min-width: 640px) 60px, 84px"
                 />
+
                 <span>
                     AVIATE{" "}
+                    
                     <span className="block text-xs font-normal tracking-widest text-slate-400 sm:ml-1 sm:inline sm:text-sm">
                         RFCM
                     </span>
@@ -85,7 +87,7 @@ export default function SiteHeader() {
                 </div>
 
                 <div
-                    ref={container}
+                    ref={ container }
                     className="relative shrink-0"
                     onBlur={(event) => {
                         if (!event.currentTarget.contains(event.relatedTarget)) {
@@ -94,24 +96,24 @@ export default function SiteHeader() {
                     }}
                 >
                     <button
-                        ref={trigger}
+                        ref={ trigger }
                         type="button"
                         className="btn btn-ghost size-11 min-h-11 rounded-xl border border-white/15 bg-transparent p-0 text-[#d4af37] shadow-none hover:border-[#d4af37]/50 hover:bg-white/5 focus-visible:outline-[#d4af37]"
-                        aria-label={open ? "Close navigation" : "Open navigation"}
-                        aria-expanded={open}
-                        aria-controls={menuId}
-                        onClick={() => setOpen((value) => !value)}
+                        aria-label={ open ? "Close navigation" : "Open navigation" }
+                        aria-expanded={ open }
+                        aria-controls={ menuId }
+                        onClick={ () => setOpen((value) => !value) }
                     >
-                        {open ? (
+                        { open ? (
                             <X className="size-6" aria-hidden="true" />
                         ) : (
                             <Menu className="size-6" aria-hidden="true" />
-                        )}
+                        ) }
                     </button>
 
-                    {open && (
+                    { open && (
                         <nav
-                            id={menuId}
+                            id={ menuId }
                             aria-label="Main navigation"
                             className="absolute top-full right-0 z-50 mt-3 w-64 max-w-[calc(100vw-2rem)] rounded-2xl border border-white/15 bg-[#101c24] p-2 shadow-xl shadow-black/30"
                         >
@@ -125,11 +127,12 @@ export default function SiteHeader() {
                                                 : undefined
                                         }
                                         className="min-h-11 rounded-xl px-4 py-3 text-slate-200 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37] aria-[current=page]:bg-white/5 aria-[current=page]:text-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         Home
                                     </Link>
                                 </li>
+
                                 <li>
                                     <Link
                                         href="/services/"
@@ -144,34 +147,30 @@ export default function SiteHeader() {
                                                 : undefined
                                         }
                                         className="min-h-11 rounded-xl px-4 py-3 text-slate-200 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37] aria-[current=page]:bg-white/5 aria-[current=page]:text-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
                                         Services
                                     </Link>
                                 </li>
+
                                 <li className="mt-2 border-t border-white/10 pt-2 md:hidden">
                                     <a
                                         href="tel:+19169934000"
                                         className="min-h-11 gap-3 rounded-xl px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
-                                        <Phone
-                                            className="size-4 shrink-0 text-[#d4af37]"
-                                            aria-hidden="true"
-                                        />
+                                        <Phone className="size-4 shrink-0 text-[#d4af37]" aria-hidden="true" />
                                         <span>(916) 993-4000</span>
                                     </a>
                                 </li>
+
                                 <li className="md:hidden">
                                     <a
                                         href="mailto:sales@aviaterfcm.com"
                                         className="min-h-11 gap-3 rounded-xl px-4 py-3 text-sm text-slate-300 hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37]"
-                                        onClick={() => setOpen(false)}
+                                        onClick={ () => setOpen(false) }
                                     >
-                                        <Mail
-                                            className="size-4 shrink-0 text-[#d4af37]"
-                                            aria-hidden="true"
-                                        />
+                                        <Mail className="size-4 shrink-0 text-[#d4af37]" aria-hidden="true" />
                                         <span className="min-w-0 break-all">
                                             sales@aviaterfcm.com
                                         </span>

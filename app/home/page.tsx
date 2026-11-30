@@ -15,6 +15,7 @@ export default function HomePage() {
             <div className="bg-[#101c24] py-4">
                 <HomeCarousel />
             </div>
+            
             <FounderComponent />
             <ContractingComponent />
             <AboutComponent />

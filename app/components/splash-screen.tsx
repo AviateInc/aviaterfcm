@@ -57,7 +57,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                 { children }
             </div>
 
-            {visible && (
+            { visible && (
                 <motion.div
                     data-site-splash
                     role="dialog"
@@ -72,6 +72,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                         if (event.key === "Escape") {
                             setVisible(false);
                         }
+                        
                         if (event.key === "Tab") {
                             event.preventDefault();
                             skipButton.current?.focus();
@@ -94,18 +95,13 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                             Aviate RFCM
                         </p>
 
-                        <h1
-                            id="splash-title"
-                            className="text-3xl font-medium tracking-tight sm:text-5xl"
-                        >
+                        <h1 id="splash-title" className="text-3xl font-medium tracking-tight sm:text-5xl">
                             Ready for takeoff.
                         </h1>
 
-                        <p
-                            id="splash-description"
-                            className="mt-4 max-w-sm text-base leading-relaxed text-slate-300"
-                        >
+                        <p id="splash-description" className="mt-4 max-w-sm text-base leading-relaxed text-slate-300">
                             Roofing, flooring &amp; construction materials.
+
                             <span className="sr-only">
                                 {" "}
                                 The home page will appear automatically after five seconds.
@@ -157,28 +153,29 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                                     d="m16 62-9-37h16l28 34 111-2c15 0 33 3 44 10l20 12c5 3 4 8-3 9L43 88 9 75 4 64Z"
                                     fill="#f1f5f9"
                                 />
+
                                 <path
                                     d="m86 71-29-57h19l62 58m-22 8-35 18H63l22-18"
                                     fill="#60a5fa"
                                 />
+
                                 <path d="m18 58-5-27h8l22 27Z" fill="#2563eb" />
                                 <path d="m186 65 15 3 10 7h-22Z" fill="#101c24" />
+
                                 <path
                                     d="M57 68h5m9 0h5m9 0h5m9 0h5m9 0h5m9 0h5m9 0h5m9 0h5m9 0h5"
                                     stroke="#334155"
                                     strokeWidth="4"
                                     strokeLinecap="round"
                                 />
+
                                 <path d="M43 83h163" stroke="#2563eb" strokeWidth="2" />
                             </svg>
                         </motion.div>
                     </div>
 
                     <div className="relative mt-8 w-full max-w-xs">
-                        <div
-                            className="h-0.5 overflow-hidden rounded-full bg-white/10"
-                            aria-hidden="true"
-                        >
+                        <div className="h-0.5 overflow-hidden rounded-full bg-white/10" aria-hidden="true">
                             <motion.div
                                 className="h-full origin-left bg-blue-300"
                                 initial={{ scaleX: 0 }}
@@ -189,6 +186,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
 
                         <div className="mt-4 flex items-center justify-between gap-4 text-sm text-slate-400">
                             <span>Welcome aboard</span>
+                            
                             <button
                                 ref={ skipButton }
                                 type="button"

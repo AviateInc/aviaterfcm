@@ -7,8 +7,7 @@ import SiteHeader from "../components/site-header";
 
 export const metadata: Metadata = {
     title: "Services | Aviate RFCM",
-    description:
-        "Roofing and flooring systems, sealants, membranes, water treatment chemicals, cleaners and systems from Aviate RFCM.",
+    description: "Roofing and flooring systems, sealants, membranes, water treatment chemicals, cleaners and systems from Aviate RFCM.",
 };
 
 export default function ServicesPage() {
@@ -16,6 +15,7 @@ export default function ServicesPage() {
         <main className="flex-1 bg-[#101c24] py-8 font-sans text-slate-50 sm:py-10">
             <div className="mx-auto w-[calc(100%-2rem)] max-w-[1600px]">
                 <SiteHeader />
+                
                 <section
                     aria-labelledby="services-heading"
                     className="card mt-4 rounded-2xl border border-white/10 bg-slate-800/40 p-6 sm:mt-6 sm:rounded-3xl sm:p-8 lg:p-10"
@@ -25,10 +25,7 @@ export default function ServicesPage() {
                         Aviate RFCM
                     </p>
 
-                    <h1
-                        id="services-heading"
-                        className="text-3xl leading-tight font-medium tracking-tight sm:text-4xl lg:text-5xl"
-                    >
+                    <h1 id="services-heading" className="text-3xl leading-tight font-medium tracking-tight sm:text-4xl lg:text-5xl">
                         Services
                     </h1>
 
@@ -41,6 +38,7 @@ export default function ServicesPage() {
                             aria-labelledby="sika-services-heading"
                             className="flex min-w-0 flex-col rounded-2xl border border-white/10 bg-slate-950/20 p-5 sm:p-6"
                         >
+
                             <div className="flex h-24 items-center justify-center md:justify-start sm:h-28">
                                 <Image
                                     src={sikaLogo}
@@ -48,10 +46,8 @@ export default function ServicesPage() {
                                     className="h-32 w-auto max-w-full object-contain sm:h-32"
                                 />
                             </div>
-                            <h2
-                                id="sika-services-heading"
-                                className="mt-6 text-2xl leading-tight font-medium tracking-tight text-slate-50"
-                            >
+
+                            <h2 id="sika-services-heading" className="mt-6 text-2xl leading-tight font-medium tracking-tight text-slate-50">
                                 <Link
                                     href="/sika-sarnafil/"
                                     className="inline-flex min-h-11 items-center rounded-sm underline-offset-4 hover:text-[#d4af37] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d4af37]"
@@ -59,6 +55,7 @@ export default function ServicesPage() {
                                     Sika Roofing &amp; Flooring
                                 </Link>
                             </h2>
+
                             <p className="mt-3 text-base leading-7 text-slate-300">
                                 We can get you everything from sealants, and membranes, to complete
                                 roofing systems and flooring systems.
@@ -76,10 +73,8 @@ export default function ServicesPage() {
                                     className="h-32 w-auto max-w-full object-contain sm:h-24"
                                 />
                             </div>
-                            <h2
-                                id="water-treatment-heading"
-                                className="mt-6 text-2xl leading-tight font-medium tracking-tight text-slate-50"
-                            >
+
+                            <h2 id="water-treatment-heading" className="mt-6 text-2xl leading-tight font-medium tracking-tight text-slate-50">
                                 <Link
                                     href="/water-treatment-services/"
                                     className="inline-flex min-h-11 items-center rounded-sm underline-offset-4 hover:text-[#d4af37] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d4af37]"
@@ -87,6 +82,7 @@ export default function ServicesPage() {
                                     Water Treatment
                                 </Link>
                             </h2>
+
                             <p className="mt-3 text-base leading-7 text-slate-300">
                                 We can provide you everything from water treatment chemicals, and
                                 cleaners to complete water treatment systems.
@@ -110,6 +106,7 @@ export default function ServicesPage() {
                             >
                                 <span className="min-w-0 break-all">sales@aviaterfcm.com</span>
                             </a>
+                            
                             <a
                                 href="tel:+19169934000"
                                 className="btn btn-outline min-h-11 border-white/25 text-slate-100 hover:border-[#d4af37] hover:bg-white/5 hover:text-[#d4af37] focus-visible:outline-[#d4af37]"

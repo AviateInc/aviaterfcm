@@ -24,23 +24,17 @@ export default function AboutComponent() {
                             <figcaption className="pt-4 text-center md:text-left">
                                 <div className="flex flex-row">
                                     <Phone className="pr-2" />
-                                    <p className="text-base font-medium text-slate-50">
-                                        (916) 993-4000
-                                    </p>
+                                    <p className="text-base font-medium text-slate-50">(916) 993-4000</p>
                                 </div>
 
                                 <div className="flex flex-row">
                                     <Mail className="pr-2" />
-                                    <p className="text-base font-medium text-slate-50">
-                                        sales@aviaterfcm.com
-                                    </p>
+                                    <p className="text-base font-medium text-slate-50">sales@aviaterfcm.com</p>
                                 </div>
 
                                 <div className="flex flex-row">
                                     <Building className="pr-2 "/>
-                                    <p className="mt-1 text-sm text-slate-400">
-                                        1418 N. Market Blvd, Sacramento, <br />CA, 95834
-                                    </p>
+                                    <p className="mt-1 text-sm text-slate-400">1418 N. Market Blvd, Sacramento, <br />CA, 95834</p>
                                 </div>
                             </figcaption>
                         </figure>
@@ -51,10 +45,7 @@ export default function AboutComponent() {
                                 About Us
                             </p>
 
-                            <h2
-                                id="founder-heading"
-                                className="max-w-2xl text-2xl leading-tight font-medium tracking-tight text-balance sm:text-3xl lg:text-4xl"
-                            >
+                            <h2 id="founder-heading" className="max-w-2xl text-2xl leading-tight font-medium tracking-tight text-balance sm:text-3xl lg:text-4xl">
                                 The Company
                             </h2>
                             

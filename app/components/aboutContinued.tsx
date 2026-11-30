@@ -3,13 +3,12 @@ import AboutContinued from "../../public/about_continued.jpg";
 
 export default function AboutContinuedComponent() {
     return (
-        <section
-            className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12"
-            aria-label="More about Aviate RFCM"
-        >
+        <section className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12" aria-label="More about Aviate RFCM">
             <div className="mx-auto w-[calc(100%-2rem)] max-w-[1600px]">
+                
                 <div className="card rounded-2xl border border-white/10 bg-slate-800/40 p-6 sm:rounded-3xl sm:p-8 lg:p-10">
                     <div className="grid items-start gap-8 md:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12 xl:grid-cols-[minmax(0,1fr)_18rem]">
+                
                         <div className="min-w-0 space-y-4 text-base leading-7 text-slate-300">
                             <p className="font-medium text-slate-100">
                                 Our superb team of personal account managers offers product

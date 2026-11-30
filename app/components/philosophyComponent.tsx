@@ -1,9 +1,6 @@
 export default function PhilosophyComponent() {
     return (
-        <section
-            className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12"
-            aria-labelledby="philosophy"
-        >
+        <section className="bg-[#101c24] pb-8 font-sans text-slate-50 sm:pb-12" aria-labelledby="philosophy">
             <div className="mx-auto w-[calc(100%-2rem)] max-w-[1600px]">
                 <div className="card rounded-2xl border border-white/10 bg-slate-800/40 p-6 sm:rounded-3xl sm:p-8 lg:p-10 flex flex-col items-center justify-center">
                     <p className="mb-3 flex items-center gap-2.5 text-sm font-semibold tracking-[0.17em] text-blue-300 uppercase">
