@@ -51,7 +51,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
         <>
             <div
                 ref={ content }
-                tabIndex={-1}
+                tabIndex={ -1 }
                 className="flex min-h-full flex-1 flex-col outline-none"
             >
                 { children }
@@ -79,11 +79,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                     }}
                 >
 
-                    <div
-                        className="pointer-events-none absolute inset-0 bg-radial from-blue-900/25 via-transparent to-transparent"
-                        aria-hidden="true"
-                    />
-
+                    <div className="pointer-events-none absolute inset-0 bg-radial from-blue-900/25 via-transparent to-transparent" aria-hidden="true" />
                     <div className="relative z-10 flex flex-col items-center text-center">
                         <Image
                             src={ aviateLogo }
@@ -117,14 +113,11 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
                         </p>
                     </div>
 
-                    <div
-                        className="relative mt-10 h-36 w-full max-w-3xl sm:mt-14 sm:h-44"
-                        aria-hidden="true"
-                    >
+                    <div className="relative mt-10 h-36 w-full max-w-3xl sm:mt-14 sm:h-44" aria-hidden="true">
                         <div className="absolute right-0 bottom-5 left-0 h-px bg-linear-to-r from-transparent via-slate-500 to-transparent" />
                         
                         <div className="absolute right-0 bottom-2 left-0 flex justify-around px-4">
-                            {Array.from({ length: 12 }, (_, index) => (
+                            { Array.from({ length: 12 }, (_, index) => (
                                 <span
                                     key={ index }
                                     className="h-0.5 w-4 rounded-full bg-blue-300/50 sm:w-7"
@@ -210,7 +203,7 @@ export default function SplashScreen({ children }: { children: ReactNode }) {
             )}
             
             <noscript>
-                <style>{"[data-site-splash] { display: none !important; }"}</style>
+                <style>{ "[data-site-splash] { display: none !important; }" }</style>
             </noscript>
         </>
     );
