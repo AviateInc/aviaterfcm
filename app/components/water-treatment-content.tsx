@@ -33,11 +33,7 @@ function renderNode(node: WaterTreatmentContentNode, key: string): ReactNode {
         return <Fragment key={ key }>{ children }</Fragment>;
     }
 
-    return createElement(
-        node.tag === "h3" ? "h2" : node.tag,
-        { key, className: contentStyles[node.tag] },
-        children,
-    );
+    return createElement(node.tag === "h3" ? "h2" : node.tag, { key, className: contentStyles[node.tag] }, children);
 }
 
 export default function WaterTreatmentContent({ nodes }: { nodes: WaterTreatmentContentNode[] }) {
