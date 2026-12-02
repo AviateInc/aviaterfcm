@@ -9,7 +9,7 @@ export default function PhilosophyComponent() {
                     </p>
 
                     <h2 className="max-w-2xl text-2xl leading-tight text-center font-medium tracking-tight text-balance sm:text-3xl lg:text-4xl">
-                        We will always be firmly rooted in these three philosophies
+                        We will always be firmly rooted in these three philosophies:
                     </h2>
 
                     <div className="mt-5 space-y-4 text-base leading-7 text-slate-300 sm:mt-6">

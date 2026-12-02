@@ -57,7 +57,7 @@ export default function FounderComponent() {
 
                                 <p>
                                     Are you tired of reaching out to a company for quotes or
-                                    assistance but you get a call attendant system? Call us @{" "}
+                                    assistance, but you get a call attendant system? Call us @{" "}
                                     <a href="tel:+19169934000" className="link link-hover rounded-sm font-semibold whitespace-nowrap text-blue-300 underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-300">(916) 993-4000</a>{" "}
                                     and you will always reach a live person, who is happy to
                                     assist you all the time.

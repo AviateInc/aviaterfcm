@@ -51,11 +51,11 @@ export default function AboutComponent() {
                             
                             <div className="mt-5 space-y-4 text-base leading-7 text-slate-300 sm:mt-6">
                                 <p className="font-medium text-slate-100">
-                                    We at Aviate Enterprises Roofing, Flooring & Construction Materials always have you, the customer, in mind.  We opened in November 5, 2018, with the goal of offering the highest quality products at competitive prices.  Although our catalog of products continues to expand rapidly, it always comes second to our customers and ensuring they receive the most informed, point-to-point service in the industry.
+                                    We at Aviate Enterprises Roofing, Flooring & Construction Materials always have you, the customer, in mind. We opened on November 5, 2018, with the goal of offering the highest quality products at competitive prices. Although our catalog of products continues to expand rapidly, it always comes second to our customers and ensuring they receive the most informed, point-to-point service in the industry.
                                 </p>
 
                                 <p className="font-medium text-slate-100">
-                                    Our superb team of personal account managers offers product knowledge, quick responses, and innovative agreements directly to buyers from prospect to delivery.  We are trained to field any and all questions—and no order is too large to find a solution!
+                                    Our superb team of personal account managers offers product knowledge, quick responses, and innovative agreements directly to buyers from prospect to delivery. We are trained to field any, and all questions, and no order is too large to find a solution!
                                 </p>
                             </div>
                         </div>

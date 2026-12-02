@@ -11,29 +11,15 @@ export default function AboutContinuedComponent() {
                 
                         <div className="min-w-0 space-y-4 text-base leading-7 text-slate-300">
                             <p className="font-medium text-slate-100">
-                                Our superb team of personal account managers offers product
-                                knowledge, quick responses, and innovative agreements directly to
-                                buyers from prospect to delivery. We are trained to field any and
-                                all questions—and no order is too large to find a solution!
+                                Our superb team of personal account managers offers product knowledge, quick responses, and innovative agreements directly to buyers from prospect to delivery. We are trained to field any, and all questions, and no order is too large to find a solution!
                             </p>
 
                             <p className="font-medium text-slate-100">
-                                Aviate Enterprises R.F.C.M is an <strong>SDVOSB</strong> (Service
-                                Disabled Veteran Owned Small Business) located at the 1418 N. Market
-                                Blvd, Sacramento, CA, 95834, and is currently in the process to be
-                                HUBZone Certified. This location has a 10,000-foot runway, over
-                                100,000 SQ FT of warehouse space, and rail access.
+                                Aviate Enterprises R.F.C.M is an <strong>SDVOSB</strong> (Service Disabled Veteran Owned Small Business) located at the 1418 N. Market Blvd, Sacramento, CA, 95834, and is currently in the process to be <strong>HUBZone</strong> Certified. This location has a 10,000-foot runway, over 100,000 SQ FT of warehouse space, and rail access.
                             </p>
 
                             <p className="font-medium text-slate-100">
-                                We envision becoming your ally to combat all of your organization
-                                {"’"}s needs, ranging from office supplies to construction
-                                equipment—and everything in between! With our distribution
-                                partnerships with Sika, we are expanding to support more needs for
-                                contractors, and we plan to continue to grow our network in order to
-                                accommodate the needs of our customers. Need a reliable small
-                                business{'’'} help arranging an important quote? Contact one of our
-                                talented contract specialists today!
+                                We envision becoming your ally to combat all your organization{"’"}s needs, ranging from office supplies to construction equipment, and everything in between! With our distribution partnerships with Sika, we are expanding to support more needs for contractors, and we plan to continue to grow our network to accommodate the needs of our customers. Need a reliable small business{"’"} help arranging an important quote? Contact one of our talented contract specialists today!
                             </p>
                         </div>
 
